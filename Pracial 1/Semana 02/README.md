@@ -5,7 +5,7 @@
 - **Universidad:** Universidad Estatal Amazónica (UEA)
 - **Carrera:** Tecnologías de Información
 - **Asignatura:** Programación Orientada a Objetos — Paralelo (F)
-- **Estudiante:** John Paguay (`Paguay Hidalgo John Henry`)
+- **Estudiante:** Paguay Hidalgo John Henry
 - **Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mg.
 - **Tema:** Técnicas de programación (Clases y Objetos en Python)
 - **Apertura:** lunes, 30 de noviembre de 2026, 07:00
