@@ -8,8 +8,6 @@
 - **Estudiante:** Paguay Hidalgo John Henry
 - **Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mg.
 - **Tema:** Técnicas de programación (Clases y Objetos en Python)
-- **Apertura:** lunes, 30 de noviembre de 2026, 07:00
-- **Cierre:** domingo, 20 de diciembre de 2026, 23:59
 
 ## Contexto y objetivo de la tarea
 
